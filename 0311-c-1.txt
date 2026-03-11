@@ -1,0 +1,33 @@
+0311-c-1
+
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    
+    int day;
+    float money;
+    char name[30];
+    char grade;
+    
+    printf ("여행지 이름");
+    scanf ("%s",name);
+    
+    printf ("여행 일수");
+    scanf ("%d", &day);
+    
+    printf ("여행 경비");
+    scanf ("%.1f", &money);
+    
+    printf ("여행 등급");
+    scanf (" %c", &grade);
+    
+    printf ("여행지:%s\n",name);
+    printf ("여행 일수:%20d일\n",day);
+    printf ("여행 경비:%.1f만원\n",money);
+    printf ("여행 등급: %c\n", grade);
+    
+    
+    return 0;
+}
