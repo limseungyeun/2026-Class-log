@@ -1,0 +1,21 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+    int num;
+    printf("숫자를 입력하세요:");
+    scanf("%d", &num);
+    if(num % 2 == 0)
+    {printf("짝수\n");
+    printf("2로 나눈 나머지가 0\n");
+    }
+    else
+    {printf("홀수\n");
+    printf("2로 나눈 나머지가 1");}
+    
+    
+    
+    //10보다 크다 -> 10초과 출력
+    
+    return 0;
+}
